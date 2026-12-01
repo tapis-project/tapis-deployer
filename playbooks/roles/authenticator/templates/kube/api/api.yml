@@ -29,7 +29,7 @@ spec:
           valueFrom:
             secretKeyRef:
               name: tapis-authenticator-secrets
-              key: AUTHENTICATOR_APP_SECRET_KEY
+              key: authenticator-app-secret-key
         - name: postgres_password
           valueFrom:
             secretKeyRef:
