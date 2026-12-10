@@ -1,5 +1,5 @@
 pods_alpine_image: alpine:3.17
-pods_postgres_image: postgres:14-alpine
+pods_postgres_image: timescale/timescaledb:2.17.2-pg14 #postgres:14-alpine
 pods_rabbitmq_image: rabbitmq:3.6.12-management
 pods_api_image: tapis/pods-api:{{ pods_image_version }}
-pods_traefik_image: traefik:3.0
+pods_traefik_image: traefik:v3.6

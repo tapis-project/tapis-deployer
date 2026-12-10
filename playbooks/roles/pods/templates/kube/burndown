@@ -11,7 +11,7 @@ kubectl delete configmap pods-config
 # App
 kubectl delete -f api.yml
 kubectl delete -f health-central.yml
-kubectl delete -f traefik-proxy.yml
+#kubectl delete -f traefik-proxy.yml ## good not to turndown so pods don't go down during simple restarts
 
 # App - when deployed in single namespace
 kubectl delete -f spawner.yml
