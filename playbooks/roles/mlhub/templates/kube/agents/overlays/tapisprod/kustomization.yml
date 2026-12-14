@@ -16,6 +16,6 @@ patches:
           spec:
             containers:
               - name: agents-api
-                image: tapis/mlhub-agents-api:26Q3.1
+                image: tapis/mlhub-agents-api:26Q4.0
                 imagePullPolicy: Always
                 resources: {}

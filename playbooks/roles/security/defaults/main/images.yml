@@ -1,6 +1,6 @@
 security_pgadmin_image: dpage/pgadmin4:6.20
 security_skadminutil_image: tapis/ubutil24.0
-security_api_image: tapis/securityapi:26Q3.0
-security_migrations_image: tapis/securitymigrate:26Q3.0
-security_util_image: tapis/ubutil:26Q3.0
+security_api_image: tapis/securityapi:26Q4.0
+security_migrations_image: tapis/securitymigrate:26Q4.0
+security_util_image: tapis/ubutil:26Q4.0
 security_postgres16_image: postgres:16.9
