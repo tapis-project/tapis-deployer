@@ -17,15 +17,17 @@ In this release:
 - N/A
 
 ### Service Updates
-- [Systems: 26Q2.0 to 26Q3.0 (tapis/systems)](https://github.com/tapis-project/tapis-systems/blob/dev/CHANGELOG.md)
-- [Jobs: 26Q2.0 to 26Q3.0 (tapis/jobs)](https://github.com/tapis-project/tapis-jobs/blob/dev/CHANGELOG.md)
-- [Authenticator: 26Q2.0 to 26Q3.0 (tapis/authenticator, tapis/authenticator-migrations)](https://github.com/tapis-project/authenticator/blob/prod/CHANGELOG.md)
-- [TapisUI: 26Q2.0 to 26Q3.0 (tapis/tapisui)](https://github.com/tapis-project/tapis-ui/blob/main/CHANGELOG.md)
-- [Tokens: 26Q2.0 to 26Q3.0 (tapis/tokens-api, tapis/tokens-api-tests)](https://github.com/tapis-project/tokens-api/blob/prod/CHANGELOG.md)
-- [Tenants: 26Q2.0 to 26Q3.0 (tapis/tenants-api, tapis/tenants-api-migrations, tapis/tenants-api-tests)](https://github.com/tapis-project/tenants-api/blob/prod/CHANGELOG.md)
-- [Pods: 26Q2.0 to 26Q3.0 (tapis/pods-api)](https://github.com/tapis-project/pods_service/blob/prod/CHANGELOG.md)
-- [Abaco/Actors: 26Q2.0 to 26Q3.0 (abaco/core-v3, abaco/nginxk8s)](https://github.com/TACC/abaco/blob/prod-v3/CHANGELOG.md)
-- [PgREST: 26Q2.0 to 26Q3.0 (tapis/pgrest-api)](https://github.com/tapis-project/paas/blob/prod/CHANGELOG.md)
+- [Systems: 26Q3.0 to 26Q4.0 (tapis/systems)](https://github.com/tapis-project/tapis-systems/blob/dev/CHANGELOG.md)
+- [Jobs: 26Q3.0 to 26Q4.0 (tapis/jobs)](https://github.com/tapis-project/tapis-jobs/blob/dev/CHANGELOG.md)
+- [Authenticator: 26Q4.0 to 26Q3.0 (tapis/authenticator, tapis/authenticator-migrations)](https://github.com/tapis-project/authenticator/blob/prod/CHANGELOG.md)
+- [TapisUI: 26Q3.0 to 26Q4.0 (tapis/tapisui)](https://github.com/tapis-project/tapis-ui/blob/main/CHANGELOG.md)
+- [Tokens: 26Q3.0 to 26Q4.0 (tapis/tokens-api, tapis/tokens-api-tests)](https://github.com/tapis-project/tokens-api/blob/prod/CHANGELOG.md)
+- [Tenants: 26Q3.0 to 26Q4.0 (tapis/tenants-api, tapis/tenants-api-migrations, tapis/tenants-api-tests)](https://github.com/tapis-project/tenants-api/blob/prod/CHANGELOG.md)
+- [Pods: 26Q3.0 to 26Q4.0 (tapis/pods-api)](https://github.com/tapis-project/pods_service/blob/prod/CHANGELOG.md)
+- [Abaco/Actors: 26Q3.0 to 26Q4.0 (abaco/core-v3, abaco/nginxk8s)](https://github.com/TACC/abaco/blob/prod-v3/CHANGELOG.md)
+- [PgREST: 26Q3.0 to 26Q4.0 (tapis/pgrest-api)](https://github.com/tapis-project/paas/blob/prod/CHANGELOG.md)
+- [MLhub: 26Q3.1 to 26Q4.0 (tapis/ml-hub-rust)](https://github.com/tapis-project/ml-hub-rust/blob/main/CHANGELOG.md)
+- [Globus-Proxy 26Q3.0 to 26Q4.0 (tapis/globus-proxy)](https://github.com/tapis-project/globus-proxy/blob/main/CHANGELOG.md)
 
 
 
