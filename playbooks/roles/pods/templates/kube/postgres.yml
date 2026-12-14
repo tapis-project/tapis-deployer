@@ -15,14 +15,14 @@ spec:
       - name: pods-postgres
         image: {{ pods_postgres_image }}
         imagePullPolicy: Always
-        args: ["-c", "max_connections=500"]
+        args: ["-c", "max_connections=800", "-c", "shared_preload_libraries=timescaledb,pg_stat_statements"]
         resources:
           requests:
             cpu: "500m"
             memory: "250M"
           limits:
             cpu: "3"
-            memory: "2G"
+            memory: "3G"
         env:
         - name: PGDATA
           value: "/pgdata/data"

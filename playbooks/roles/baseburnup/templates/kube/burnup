@@ -315,6 +315,10 @@ secondary_services() {
   jobs
 {% endif %}
 
+{% if  "tapisui" in components_to_deploy %}
+  tapisui
+{% endif %}
+
 {% if  "meta" in components_to_deploy %}
   meta
 {% endif %}
@@ -329,10 +333,6 @@ secondary_services() {
 
 {% if  "container-registry" in components_to_deploy %}
   container-registry
-{% endif %}
-
-{% if  "mlhub" in components_to_deploy %}
-  mlhub
 {% endif %}
 
 {% if  "monitoring" in components_to_deploy %}
@@ -359,8 +359,8 @@ secondary_services() {
   pods
 {% endif %}
 
-{% if  "tapisui" in components_to_deploy %}
-  tapisui
+{% if  "mlhub" in components_to_deploy %}
+  mlhub
 {% endif %}
 
 {% if  "workflows" in components_to_deploy %}
