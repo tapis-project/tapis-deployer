@@ -9,27 +9,39 @@ In this release:
   - Several critical security updates 
 - Streams
   - revokeUserRole was renamed to revokeRole.
+- Security (SK)
+  - Removed support for addChildRole.
+- Files:
+  - minor bug fix.
+- Apps:
+  - minor bug fix.
+- Jobs:
+  - Improved SSH error recovery.
+- Utility Containers updated to latest base images.
 
 ### Breaking Changes for Deployer Admins
-- N/A
+- Authenticator needs AUTHENTICATOR_APP_SECRET_KEY set in tapis-authenticator-secrets 
 
 ### Breaking Changes for Service APIs
-- N/A
+- Security Kernel: Support for *addChildRole* has been removed.
 
 ### Service Updates
-- [Systems: 26Q3.0 to 26Q4.0 (tapis/systems)](https://github.com/tapis-project/tapis-systems/blob/dev/CHANGELOG.md)
-- [Jobs: 26Q3.0 to 26Q4.0 (tapis/jobs)](https://github.com/tapis-project/tapis-jobs/blob/dev/CHANGELOG.md)
-- [Authenticator: 26Q4.0 to 26Q3.0 (tapis/authenticator, tapis/authenticator-migrations)](https://github.com/tapis-project/authenticator/blob/prod/CHANGELOG.md)
-- [TapisUI: 26Q3.0 to 26Q4.0 (tapis/tapisui)](https://github.com/tapis-project/tapis-ui/blob/main/CHANGELOG.md)
-- [Tokens: 26Q3.0 to 26Q4.0 (tapis/tokens-api, tapis/tokens-api-tests)](https://github.com/tapis-project/tokens-api/blob/prod/CHANGELOG.md)
-- [Tenants: 26Q3.0 to 26Q4.0 (tapis/tenants-api, tapis/tenants-api-migrations, tapis/tenants-api-tests)](https://github.com/tapis-project/tenants-api/blob/prod/CHANGELOG.md)
-- [Pods: 26Q3.0 to 26Q4.0 (tapis/pods-api)](https://github.com/tapis-project/pods_service/blob/prod/CHANGELOG.md)
 - [Abaco/Actors: 26Q3.0 to 26Q4.0 (abaco/core-v3, abaco/nginxk8s)](https://github.com/TACC/abaco/blob/prod-v3/CHANGELOG.md)
-- [PgREST: 26Q3.0 to 26Q4.0 (tapis/pgrest-api)](https://github.com/tapis-project/paas/blob/prod/CHANGELOG.md)
+- [Apps: 26Q3.0 to 26Q4.0 (tapis/apps)](https://github.com/tapis-project/tapis-apps/blob/dev/CHANGELOG.md)
+- [Authenticator: 26Q3.0 to 26Q4.0 (tapis/authenticator, tapis/authenticator-migrations)](https://github.com/tapis-project/authenticator/blob/prod/CHANGELOG.md)
+- [Files: 26Q3.0 to 26Q4.0 (tapis/files)](https://github.com/tapis-project/tapis-files/blob/dev/CHANGELOG.md)
+- [Globus-Proxy: 26Q3.0 to 26Q4.0 (tapis/globus-proxy)](https://github.com/tapis-project/globus-proxy/blob/main/CHANGELOG.md)
+- [Jobs: 26Q3.0 to 26Q4.0 (tapis/jobs)](https://github.com/tapis-project/tapis-jobs/blob/dev/CHANGELOG.md)
 - [MLhub: 26Q3.1 to 26Q4.0 (tapis/ml-hub-rust)](https://github.com/tapis-project/ml-hub-rust/blob/main/CHANGELOG.md)
-- [Globus-Proxy 26Q3.0 to 26Q4.0 (tapis/globus-proxy)](https://github.com/tapis-project/globus-proxy/blob/main/CHANGELOG.md)
-
-
+- [Notifications: 26Q3.0 to 26Q4.0 (tapis/notifications)](https://github.com/tapis-project/tapis-notifications/blob/dev/CHANGELOG.md)
+- [PgREST: 26Q3.0 to 26Q4.0 (tapis/pgrest-api)](https://github.com/tapis-project/paas/blob/prod/CHANGELOG.md)
+- [Pods: 26Q3.0 to 26Q4.0 (tapis/pods-api)](https://github.com/tapis-project/pods_service/blob/prod/CHANGELOG.md)
+- [Security: 26Q3.0 to 26Q4.0 (tapis/security)](https://github.com/tapis-project/tapis-security/blob/dev/CHANGELOG.md)
+- [Systems: 26Q3.0 to 26Q4.0 (tapis/systems)](https://github.com/tapis-project/tapis-systems/blob/dev/CHANGELOG.md)
+- [Tapipy: 26Q3.0 to 26Q4.0 (tapis/tapipy)](https://github.com/tapis-project/tapipy/blob/main/CHANGELOG.md)
+- [TapisUI: 26Q3.0 to 26Q4.0 (tapis/tapisui)](https://github.com/tapis-project/tapis-ui/blob/main/CHANGELOG.md)
+- [Tenants: 26Q3.0 to 26Q4.0 (tapis/tenants-api, tapis/tenants-api-migrations, tapis/tenants-api-tests)](https://github.com/tapis-project/tenants-api/blob/prod/CHANGELOG.md)
+- [Tokens: 26Q3.0 to 26Q4.0 (tapis/tokens-api, tapis/tokens-api-tests)](https://github.com/tapis-project/tokens-api/blob/prod/CHANGELOG.md)
 
 ## 26Q3
 
