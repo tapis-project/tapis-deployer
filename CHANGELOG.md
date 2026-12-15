@@ -17,6 +17,7 @@ In this release:
   - minor bug fix.
 - Jobs:
   - Improved SSH error recovery.
+- Utility Containers updated to latest base images.
 
 ### Breaking Changes for Deployer Admins
 - Authenticator needs AUTHENTICATOR_APP_SECRET_KEY set in tapis-authenticator-secrets 
