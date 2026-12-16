@@ -25,7 +25,7 @@ spec:
             secretKeyRef:
               name: tapis-authenticator-secrets
               key: dev-ldap-bind-credential
-        - name: AUTHENTICATOR_APP_SECRET_KEY
+        - name: authenticator-app-secret-key
           valueFrom:
             secretKeyRef:
               name: tapis-authenticator-secrets
